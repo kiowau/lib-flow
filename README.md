@@ -11,10 +11,10 @@ A Python-based application for managing books, featuring Admin and User roles
 - User registration and login.
 - Reserve books.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - Python 3.x
 
-## 🏃 How to Run
+##  How to Run
 1. Clone the repository: `git clone <your-repo-link>`
 2. Run the application: `python main.py`
 
